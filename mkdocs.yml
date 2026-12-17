@@ -180,6 +180,7 @@ nav:
           - 'ISLE Site Template':
               - 'Introduction to Site Template': 'installation/docker/site-template/site-template.md'
               - 'Creating Your Site': 'installation/docker/site-template/setup.md'
+              - 'Removing Blazegraph': 'installation/docker/site-template/removing-blazegraph.md'
               - 'Docker Modifications': 'installation/docker/site-template/docker-modifications.md'
               - 'Working in Your Containers': 'installation/docker/site-template/containers.md'
               - 'Updating': 'installation/docker/site-template/updating.md'
