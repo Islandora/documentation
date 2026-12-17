@@ -3,7 +3,7 @@
 These instructions configure a new ISLE Site Template installation to store files in Drupal instead of Fedora. Run the commands from the root of your site repository before importing its configuration. Paths and service names may differ in customized installations.
 
 !!! warning
-    Changing configuration does not move existing files or Fedora metadata. For an existing site, back up Drupal and Fedora and migrate and verify all Fedora files and metadata before removing services, volumes, or the database. Fedora versioning and other Fedora integrations will no longer work. Do not delete the data until you have verified your migration and backups.
+    Changing configuration does not move existing files or Fedora metadata. If files have already been uploaded to Fedora, migrate them before removing Fedora or reupload them after the change. Migrating existing content is outside the scope of this guide. Back up Drupal and Fedora, and retain the Fedora data until you have verified that all needed files and metadata are available. Fedora versioning and other Fedora integrations will no longer work.
 
 ## Choose file storage
 
